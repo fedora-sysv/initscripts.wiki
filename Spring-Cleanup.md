@@ -9,5 +9,9 @@ Since not all of the files might have a good package candiate where they should 
 ## Files to be removed completely
  * **ChangeLog** - created automatically in [Makefile](https://github.com/fedora-sysv/initscripts/blob/master/Makefile#L90) - this is no longer needed (use `git log` for these purposes)
  * [**NetworkManager/dispatcher.d/00-netreport**](https://github.com/fedora-sysv/initscripts/blob/master/NetworkManager/dispatcher.d/00-netreport) | [**src/netreport.c**](https://github.com/fedora-sysv/initscripts/blob/master/src/netreport.c) | [**src/netreport.1**](https://github.com/fedora-sysv/initscripts/blob/master/src/netreport.1) - this concept is quite outdated, and IMHO not sane to use at all
+* [examples/networking/](https://github.com/fedora-sysv/initscripts/tree/master/examples/networking) - examples here can be misleading, because they are not comprehensive enough (IMHO they are quite useless)
+* [changes.ipv6](https://github.com/fedora-sysv/initscripts/blob/master/changes.ipv6) - 15 years old "changelog" for IPv6
+* [ipv6-6to4.howto](https://github.com/fedora-sysv/initscripts/blob/master/ipv6-6to4.howto) - 15 years old tutorial for 6to4 setup
+* [ipv6-tunnel.howto](https://github.com/fedora-sysv/initscripts/blob/master/ipv6-tunnel.howto) - 16 years old tutorial for IPv6 tunnel
 
 
