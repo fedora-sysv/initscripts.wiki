@@ -4,3 +4,7 @@ Many of the files end up in initscripts before, because they were needed for Fed
 
 Since not all of the files might have a good package candiate where they should be moved, we expect to create a new package for Fedora/RHEL, where files like it should live. The work name for this package should be `randc` (read *random crap*) for now.
 
+## Files to be removed completely
+ * a
+ * b
+
