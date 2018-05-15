@@ -8,5 +8,6 @@ Since not all of the files might have a good package candiate where they should 
 
 ## Files to be removed completely
  * **ChangeLog** - created automatically in [Makefile](https://github.com/fedora-sysv/initscripts/blob/master/Makefile#L90) - this is no longer needed (use `git log` for these purposes)
- * 
+ * [**NetworkManager/dispatcher.d/00-netreport**](https://github.com/fedora-sysv/initscripts/blob/master/NetworkManager/dispatcher.d/00-netreport) | [**src/netreport.c**](https://github.com/fedora-sysv/initscripts/blob/master/src/netreport.c) | [**src/netreport.1**](https://github.com/fedora-sysv/initscripts/blob/master/src/netreport.1) - this concept is quite outdated, and IMHO not sane to use at all
+
 
