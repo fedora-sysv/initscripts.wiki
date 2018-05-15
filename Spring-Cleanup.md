@@ -13,5 +13,9 @@ Since not all of the files might have a good package candiate where they should 
 * [changes.ipv6](https://github.com/fedora-sysv/initscripts/blob/master/changes.ipv6) - 15 years old "changelog" for IPv6
 * [ipv6-6to4.howto](https://github.com/fedora-sysv/initscripts/blob/master/ipv6-6to4.howto) - 15 years old tutorial for 6to4 setup
 * [ipv6-tunnel.howto](https://github.com/fedora-sysv/initscripts/blob/master/ipv6-tunnel.howto) - 16 years old tutorial for IPv6 tunnel
+* [sysvinitfiles](https://github.com/fedora-sysv/initscripts/blob/master/sysvinitfiles) - we tell everybody to use `systemd`'s unit files if needed, we really shouldn't ship old tutorial on writing SysV init files
+* [sys-unconfig](https://github.com/fedora-sysv/initscripts/blob/master/sys-unconfig) - from what I have been told, this is concept has been obsoleted, and using this script is potentionally dangerous
+* [src/consoletype.c](https://github.com/fedora-sysv/initscripts/blob/master/src/consoletype.c) | [consoletype.1](https://github.com/fedora-sysv/initscripts/blob/master/src/consoletype.1) - this has been used only by [lang.sh](https://github.com/fedora-sysv/initscripts/blob/master/lang.sh) & [lang.csh](https://github.com/fedora-sysv/initscripts/blob/master/lang.csh) files, and it should be OK to use `tty` instead in those files. However, it's possible people are still using it, so we have to be ready to bring it back if necessary. (Maybe issue a transition period with deprecation warning?)
+* 
 
 
