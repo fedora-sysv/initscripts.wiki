@@ -7,6 +7,6 @@ Another reason to make this change is to remove some dependencies of other packa
 Since not all of the files might have a good package candiate where they should be moved, we expect to create a new package for Fedora/RHEL, where files like it should live. The work name for this package should be `randc` (read *random crap*) for now.
 
 ## Files to be removed completely
- * **ChangeLog** - created automatically in Makefile (https://github.com/fedora-sysv/initscripts/blob/master/Makefile#L90) - this is no longer needed, since we have `git log` for these purposes
+ * **ChangeLog** - created automatically in [Makefile](https://github.com/fedora-sysv/initscripts/blob/master/Makefile#L90) - this is no longer needed, since we have `git log` for these purposes
  * 
 
