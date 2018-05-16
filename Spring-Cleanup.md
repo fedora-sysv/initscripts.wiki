@@ -22,4 +22,6 @@ Since not all of the files might have a good package candiate where they should 
 * [src/shvar.c](https://github.com/fedora-sysv/initscripts/blob/master/src/shvar.c) | [src/shvar.h](https://github.com/fedora-sysv/initscripts/blob/master/src/shvar.h) - no longer used by anything in initscripts
 
 ## Files to be moved into different packages:
-* [lang.sh](https://github.com/fedora-sysv/initscripts/blob/master/lang.sh) | [lang.csh](https://github.com/fedora-sysv/initscripts/blob/master/lang.csh) - these should be moved into `setup` package (see [fedora-devel](https://lists.fedoraproject.org/archives/list/devel@lists.fedoraproject.org/thread/GO6XPSITG3YQELYT3LCO3KSQJH4MYOBP/) mailing list why we still need it in Fedora)
+* [adjtime](https://github.com/fedora-sysv/initscripts/blob/master/adjtime) - this will be moved into `util-linux`, because it is needed only by `hwclock` (part of `util-linux`)
+* [lang.sh](https://github.com/fedora-sysv/initscripts/blob/master/lang.sh) | [lang.csh](https://github.com/fedora-sysv/initscripts/blob/master/lang.csh) - these should be moved into `setup` package (see [fedora-devel](https://lists.fedoraproject.org/archives/list/devel@lists.fedoraproject.org/thread/GO6XPSITG3YQELYT3LCO3KSQJH4MYOBP/) mailing list why we still need it in Fedora) - NOTE: We should check other distros about how they deal with locale issues.
+* 
