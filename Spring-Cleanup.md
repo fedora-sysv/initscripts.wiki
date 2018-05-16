@@ -26,4 +26,7 @@ Since not all of the files might have a good package candiate where they should 
 * [adjtime](https://github.com/fedora-sysv/initscripts/blob/master/adjtime) - this will be moved into `util-linux`, because it is needed only by `hwclock` (part of `util-linux`)
 * [lang.sh](https://github.com/fedora-sysv/initscripts/blob/master/lang.sh) | [lang.csh](https://github.com/fedora-sysv/initscripts/blob/master/lang.csh) - these should be moved into `setup` package (see [fedora-devel](https://lists.fedoraproject.org/archives/list/devel@lists.fedoraproject.org/thread/GO6XPSITG3YQELYT3LCO3KSQJH4MYOBP/) mailing list why we still need it in Fedora) - NOTE: We should check other distros about how they deal with locale issues.
 * [networks](https://github.com/fedora-sysv/initscripts/blob/master/networks) - this should be moved into `setup` package, and it's [man page](http://man7.org/linux/man-pages/man5/networks.5.html) should be added as well
-* 
+* [src/sushell](https://github.com/fedora-sysv/initscripts/blob/master/src/sushell) - we are waiting for a word from SELinux guys, if is still needed or if we can just drop. If it is still needed, then this should be moved into `selinux` package.
+
+
+* [src/usernetctl.c](https://github.com/fedora-sysv/initscripts/blob/master/src/usernetctl.c) | [src/usernetctl.c](https://github.com/fedora-sysv/initscripts/blob/master/src/usernetctl.c) - these will be moved into a new separate (sub)package called `network-scripts`
