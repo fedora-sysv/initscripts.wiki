@@ -20,7 +20,7 @@ Since not all of the files might have a good package candiate where they should 
 * [src/ifup.8](https://github.com/fedora-sysv/initscripts/blob/master/src/ifup.8)
 * [src/usleep.c](https://github.com/fedora-sysv/initscripts/blob/master/src/usleep.c) | [src/usleep.1](https://github.com/fedora-sysv/initscripts/blob/master/src/usleep.1) - the `sleep` utility now supports microseconds as well. We have been displaying deprecation warning for last 2 Fedora releases, but some people might still rely on it.
 * [src/shvar.c](https://github.com/fedora-sysv/initscripts/blob/master/src/shvar.c) | [src/shvar.h](https://github.com/fedora-sysv/initscripts/blob/master/src/shvar.h) - no longer used by anything in initscripts
-* [po/xgettext_sh](https://github.com/fedora-sysv/initscripts/blob/master/po/xgettext_sh) - we should check, if we can safely remove this file, and use the [po/xgettext_sh.py](https://github.com/fedora-sysv/initscripts/blob/master/po/xgettext_sh.py) only
+* [po/xgettext_sh](https://github.com/fedora-sysv/initscripts/blob/master/po/xgettext_sh) - hopefully it should be enough to use [po/xgettext_sh.py](https://github.com/fedora-sysv/initscripts/blob/master/po/xgettext_sh.py) only
 
 ## Files to be moved into different packages:
 * [adjtime](https://github.com/fedora-sysv/initscripts/blob/master/adjtime) - this will be moved into `util-linux`, because it is needed only by `hwclock` (part of `util-linux`)
