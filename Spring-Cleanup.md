@@ -33,6 +33,8 @@ Since not all of the files might have a good package candiate where they should 
 * [systemd/fedora-loadmodules](https://github.com/fedora-sysv/initscripts/blob/master/systemd/fedora-loadmodules) | [systemd/system/fedora-loadmodules.service](https://github.com/fedora-sysv/initscripts/blob/master/systemd/system/fedora-loadmodules.service) - this script does IMHO quite nasty thing, and I would prefer to not have it in Fedora/RHEL at all. On the other hand, this might be quite utilized by people, so this needs to be discussed first properly... If we can't drop it, then this should be moved into `setup` package if possible.
 
 ## Files that will be moved into new (sub)packages
-
 * [src/usernetctl.c](https://github.com/fedora-sysv/initscripts/blob/master/src/usernetctl.c) | [src/usernetctl.c](https://github.com/fedora-sysv/initscripts/blob/master/src/usernetctl.c) - these will be moved into a new separate (sub)package called `network-scripts`
 * [rwtab](https://github.com/fedora-sysv/initscripts/blob/master/rwtab) | [statetab](https://github.com/fedora-sysv/initscripts/blob/master/statetab) | [rc.d/init.d/netconsole](https://github.com/fedora-sysv/initscripts/blob/master/rc.d/init.d/netconsole) | [ysconfig/readonly-root](https://github.com/fedora-sysv/initscripts/blob/master/sysconfig/readonly-root) - we can't remove these yet, but it does not exactly relate to `initscripts`. Therefore, a new (sub)package `readonly-root` will be created for now.
+
+## Additional notes:
+* We expect that [sysconfig.txt](https://github.com/fedora-sysv/initscripts/blob/master/sysconfig.txt) will be dropped eventually as well, together with the `examples/` and some other man pages. We will replace them with new man page for network-scripts, which will be written from scratch to be up-to-date.
