@@ -35,6 +35,7 @@ Since not all of the files might have a good package candiate where they should 
 ## Files that will be moved into new (sub)packages
 * [src/usernetctl.c](https://github.com/fedora-sysv/initscripts/blob/master/src/usernetctl.c) | [src/usernetctl.c](https://github.com/fedora-sysv/initscripts/blob/master/src/usernetctl.c) - these will be moved into a new separate (sub)package called `network-scripts`
      * _(lnykryn) Maybe we can drop this? With NM it should not be needed._
+     * _(dkaspar) I guess we can, but we shoul really split it first. I'm affraid this drop might need a Fedora Systew-Wide change proposal or at least discussion on fedora-devel mailing list, otherwise it will backfire at us._
 * [rwtab](https://github.com/fedora-sysv/initscripts/blob/master/rwtab) | [statetab](https://github.com/fedora-sysv/initscripts/blob/master/statetab) | [rc.d/init.d/netconsole](https://github.com/fedora-sysv/initscripts/blob/master/rc.d/init.d/netconsole) | [ysconfig/readonly-root](https://github.com/fedora-sysv/initscripts/blob/master/sysconfig/readonly-root) - we can't remove these yet, but it does not exactly relate to `initscripts`. Therefore, a new (sub)package `readonly-root` will be created for now.
 
 ## Additional notes:
