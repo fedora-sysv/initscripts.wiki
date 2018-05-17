@@ -10,6 +10,7 @@ Since not all of the files might have a good package candiate where they should 
  * **ChangeLog** - created automatically in [Makefile](https://github.com/fedora-sysv/initscripts/blob/master/Makefile#L90) - this is no longer needed (use `git log` for these purposes)
  * [NetworkManager/dispatcher.d/00-netreport](https://github.com/fedora-sysv/initscripts/blob/master/NetworkManager/dispatcher.d/00-netreport) | [src/netreport.c](https://github.com/fedora-sysv/initscripts/blob/master/src/netreport.c) | [src/netreport.1](https://github.com/fedora-sysv/initscripts/blob/master/src/netreport.1) | [initscripts.tmpfiles.d](https://github.com/fedora-sysv/initscripts/blob/master/initscripts.tmpfiles.d) - the `netreport` concept is quite outdated, and IMHO not sane to use at all
 * [examples/networking/](https://github.com/fedora-sysv/initscripts/tree/master/examples/networking) - examples here can be misleading, because they are not comprehensive enough (IMHO they are quite useless)
+     * _(lnykryn) I think we should keep those, they are a good starting point and they were added recently._
 * [changes.ipv6](https://github.com/fedora-sysv/initscripts/blob/master/changes.ipv6) - 15 years old "changelog" for IPv6
 * [ipv6-6to4.howto](https://github.com/fedora-sysv/initscripts/blob/master/ipv6-6to4.howto) - 15 years old tutorial for 6to4 setup
 * [ipv6-tunnel.howto](https://github.com/fedora-sysv/initscripts/blob/master/ipv6-tunnel.howto) - 16 years old tutorial for IPv6 tunnel
@@ -17,11 +18,13 @@ Since not all of the files might have a good package candiate where they should 
 * [sys-unconfig](https://github.com/fedora-sysv/initscripts/blob/master/sys-unconfig) - from what I have been told, this is concept has been obsoleted, and using this script is potentionally dangerous
 * [src/consoletype.c](https://github.com/fedora-sysv/initscripts/blob/master/src/consoletype.c) | [consoletype.1](https://github.com/fedora-sysv/initscripts/blob/master/src/consoletype.1) - this has been used only by [lang.sh](https://github.com/fedora-sysv/initscripts/blob/master/lang.sh) & [lang.csh](https://github.com/fedora-sysv/initscripts/blob/master/lang.csh) files, and it should be OK to use `tty` instead in those files. However, it's possible people are still using it, so we have to be ready to bring it back if necessary. (Maybe issue a transition period with deprecation warning?)
 * [src/genhostid.c](https://github.com/fedora-sysv/initscripts/blob/master/src/genhostid.c) | [src/genhostid.1](https://github.com/fedora-sysv/initscripts/blob/master/src/genhostid.1) - the `/etc/hostid` has been superseeded with `systemd`'s `/etc/machine-id`.
+     * _(lnykryn) This can't be removed immediately, there needs to be a depreciation period, with a clear warning._
 * [src/ifup.8](https://github.com/fedora-sysv/initscripts/blob/master/src/ifup.8)
 * [src/usleep.c](https://github.com/fedora-sysv/initscripts/blob/master/src/usleep.c) | [src/usleep.1](https://github.com/fedora-sysv/initscripts/blob/master/src/usleep.1) - the `sleep` utility now supports microseconds as well. We have been displaying deprecation warning for last 2 Fedora releases, but some people might still rely on it.
 * [src/shvar.c](https://github.com/fedora-sysv/initscripts/blob/master/src/shvar.c) | [src/shvar.h](https://github.com/fedora-sysv/initscripts/blob/master/src/shvar.h) - no longer used by anything in initscripts
 * [po/xgettext_sh](https://github.com/fedora-sysv/initscripts/blob/master/po/xgettext_sh) - hopefully it should be enough to use [po/xgettext_sh.py](https://github.com/fedora-sysv/initscripts/blob/master/po/xgettext_sh.py) only
 * [systemd/fedora-import-state](https://github.com/fedora-sysv/initscripts/blob/master/systemd/fedora-import-state) | [systemd/system/fedora-import-state.service](https://github.com/fedora-sysv/initscripts/blob/master/systemd/system/fedora-import-state.service) - to remove these will take more time. First we need to fix `network-scripts`, `NetworkManager` and `dracut` to be able use network configuration from `/run/` folder. Then we should be able to remove this service.
+     * _(lnykryn) Also we need to check dhcp and fcoe package. And after we fix those, we should add there a deprecation warning before we drop it completely._
 
 ## Files to be moved into different packages:
 * [adjtime](https://github.com/fedora-sysv/initscripts/blob/master/adjtime) - this will be moved into `util-linux`, because it is needed only by `hwclock` (part of `util-linux`)
@@ -34,6 +37,7 @@ Since not all of the files might have a good package candiate where they should 
 
 ## Files that will be moved into new (sub)packages
 * [src/usernetctl.c](https://github.com/fedora-sysv/initscripts/blob/master/src/usernetctl.c) | [src/usernetctl.c](https://github.com/fedora-sysv/initscripts/blob/master/src/usernetctl.c) - these will be moved into a new separate (sub)package called `network-scripts`
+     * _(lnykryn) Maybe we can drop this? With NM it should not be needed._
 * [rwtab](https://github.com/fedora-sysv/initscripts/blob/master/rwtab) | [statetab](https://github.com/fedora-sysv/initscripts/blob/master/statetab) | [rc.d/init.d/netconsole](https://github.com/fedora-sysv/initscripts/blob/master/rc.d/init.d/netconsole) | [ysconfig/readonly-root](https://github.com/fedora-sysv/initscripts/blob/master/sysconfig/readonly-root) - we can't remove these yet, but it does not exactly relate to `initscripts`. Therefore, a new (sub)package `readonly-root` will be created for now.
 
 ## Additional notes:
