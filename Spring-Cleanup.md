@@ -4,7 +4,7 @@ Many of the files end up in initscripts before, because they were needed for Fed
 
 Another reason to make this change is to remove some dependencies of other packages on initscripts. Preferably, we would like to get to a point in the future, where the initscripts package could be uninstalled for the users that wish to do so (on their own risk).
 
-Since not all of the files might have a good package candiate where they should be moved, we expect to create a new package for Fedora/RHEL, where files like it should live. The work name for this package should be `randc` (read *random crap*) for now.
+Since not all of the files might have a good package candiate where they should be moved, we expect to create a new package for Fedora/RHEL, where files like it should live. The work name for this package should be `randc` (read *random crap*) for now. :D
 
 ## Files to be removed completely
  * **ChangeLog** - created automatically in [Makefile](https://github.com/fedora-sysv/initscripts/blob/master/Makefile#L90) - this is no longer needed (use `git log` for these purposes)
