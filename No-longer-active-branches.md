@@ -1,13 +1,11 @@
-This is the list of no longer used git branches and their corresponding [SHA-1 hashes](https://en.wikipedia.org/wiki/SHA-1).
-
-In case you need to check out our old git branches for any reasons, you can do
-so locally (after cloning the repository) with this command:
-
+In case you need to check out our old git branches for any reasons, you can do so locally (after cloning the repository) with this command:
 ```
 $ git checkout -b <branch name> <SHA-1 hash>
 ```
 
- branch name                 | SHA-1 hash
+*List of branches and their corresponding hashes:*
+
+ branch name                 | [SHA-1 hash](https://en.wikipedia.org/wiki/SHA-1)
 -----------------------------|----------------------------------------
 initscripts-FC1-branch       |[516fdb9ffde8199d66212241b67956ae21b76bea](https://github.com/fedora-sysv/initscripts/commit/516fdb9ffde8199d66212241b67956ae21b76bea)
 initscripts-FC2-branch       |[f3d2594413456574a0269813bdd351d6b0754924](https://github.com/fedora-sysv/initscripts/commit/f3d2594413456574a0269813bdd351d6b0754924)
