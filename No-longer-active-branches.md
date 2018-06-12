@@ -25,6 +25,7 @@ F15-branch                   |[afd5fa70b8ae507736d8619d9b54ee10ac3eaf50](https:/
 F16-branch                   |[1baf69352e5f1d3a73827974a937b93eaf3ba9a9](https://github.com/fedora-sysv/initscripts/commit/1baf69352e5f1d3a73827974a937b93eaf3ba9a9)
 F17-branch                   |[ccea0dc2f03041056e8b5a07ea9c7baff1c741c2](https://github.com/fedora-sysv/initscripts/commit/ccea0dc2f03041056e8b5a07ea9c7baff1c741c2)
 F18-branch                   |[7ae0decf762beed8ff17c03fd203e78e3108b46b](https://github.com/fedora-sysv/initscripts/commit/7ae0decf762beed8ff17c03fd203e78e3108b46b)
+                             |
 initscripts-3_0E-branch      |[a1d18e8bcb70eb2df53d690cb64138e60cdbb506](https://github.com/fedora-sysv/initscripts/commit/a1d18e8bcb70eb2df53d690cb64138e60cdbb506)
 initscripts-3_0E-rhgb-branch |[6fd5fcccc3aa5fdbdbcab8f7425f87d72ef1a3b4](https://github.com/fedora-sysv/initscripts/commit/6fd5fcccc3aa5fdbdbcab8f7425f87d72ef1a3b4)
 initscripts-7_0-branch       |[475ece0115c304cb546dd789a68e1927498f1cf5](https://github.com/fedora-sysv/initscripts/commit/475ece0115c304cb546dd789a68e1927498f1cf5)
