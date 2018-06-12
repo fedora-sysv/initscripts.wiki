@@ -1,4 +1,6 @@
-This is the list of no longer used git branches and their corresponding [SHA-1 hashes](https://en.wikipedia.org/wiki/SHA-1). In case you need to check out our old git branches for any reasons, you can do
+This is the list of no longer used git branches and their corresponding [SHA-1 hashes](https://en.wikipedia.org/wiki/SHA-1).
+
+In case you need to check out our old git branches for any reasons, you can do
 so locally (after cloning the repository) with this command:
 
 ```
